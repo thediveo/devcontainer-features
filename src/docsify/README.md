@@ -7,7 +7,7 @@ Automatically serves ./docs (or another) workspace directory via 'browser-sync' 
 
 ```json
 "features": {
-    "ghcr.io/thediveo/devcontainer-features/docsify:1": {}
+    "ghcr.io/thediveo/devcontainer-features/docsify:2": {}
 }
 ```
 
@@ -17,8 +17,6 @@ Automatically serves ./docs (or another) workspace directory via 'browser-sync' 
 |-----|-----|-----|-----|
 | port | TCP port serving the docsified documentation | string | 3300 |
 | docs-path | workspace relative directory to serve from | string | docs |
-| reload-delay | time in milliseconds to delay the reload event following file changes | string | 2000 |
-| reload-debounce | time in milliseconds to restrict the frequency in which browser:reload events can be emitted to connected clients | string | 5000 |
 
 ## Feature Dependency
 
